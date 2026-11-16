@@ -24,7 +24,7 @@
 | 📤 **本地备份** | 导出全部配置为 JSON 备份，随时恢复（免费版导入最多恢复 5 个站点） |
 | ⚡ **实时预览** | 所有修改即时生效，无需刷新页面 |
 | 🌍 **多语言界面** | 支持英文、中文、西班牙文、德文、日文、法文 |
-| 🔒 **最小权限** | 仅需 `storage`、`scripting` + `host_permissions` |
+| 🔒 **最小权限** | 仅需 `storage`、`scripting`、`alarms` + `host_permissions` |
 | 🏗️ **Manifest V3** | 基于 Manifest V3 Service Worker 架构 |
 | 🔄 **一键重置** | 移除当前站点配置；若设置了默认主题则回退到默认主题 |
 
@@ -106,7 +106,7 @@
 
 ## 隐私
 
-- 仅需 `storage`、`scripting` + `host_permissions` 权限
+- 仅需 `storage`、`scripting`、`alarms` + `host_permissions` 权限
 - `storage`：在本地保存自定义颜色、缩放、字体、站点黑名单和主题偏好，不存储网页内容；可选的高级云端同步使用 `storage.sync`
 - `scripting`：仅用于向当前标签页注入生成的 CSS 样式（扩展的隔离环境），不读取页面内容，也不执行远程代码
 - `alarms`：仅在定时切换的生效/失效时刻唤醒后台，不涉及任何数据，也不做后台轮询

@@ -129,7 +129,7 @@ Click **⚙ Config Manager** in the top-right corner of the popup header to open
 StylePatch follows privacy-by-design principles and collects zero user data:
 
 1. **Permissions requested** — only four:
-   - `storage`: Saves your custom colors, font size, site blacklist and theme preferences. Local data uses the extension's local storage (`storage.local`); the optional Pro Cloud Sync uses the browser's sync storage (`storage.sync`) — the same permission on every supported browser.
+   - `storage`: Saves your custom colors, page zoom, font family, site blacklist and theme preferences. Local data uses the extension's local storage (`storage.local`); the optional Pro Cloud Sync uses the browser's sync storage (`storage.sync`) — the same permission on every supported browser.
    - `scripting`: Used only to inject the generated CSS into the current tab (in the extension's isolated world). It does not read page content or execute remote code.
    - `alarms`: Used only to wake the service worker at the scheduled dark-mode boundary. No data is involved and nothing polls in the background.
    - `host_permissions`: Only used to inject custom CSS styles to adjust page appearance. Does not read DOM text, images, cookies, login credentials or form data.
