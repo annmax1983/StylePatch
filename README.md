@@ -16,7 +16,7 @@ A lightweight browser extension that lets you customize any webpage's background
 
 | Feature | Description |
 |---------|-------------|
-| 🎨 **Background, Text & Link Color** | Pick any color via native color picker or type hex code directly; link color auto-adjusts for readability |
+| 🎨 **Background, Text & Link Color** | Pick any color via native color picker or type hex code directly; link color can also follow the background automatically |
 | 🔠 **Page Zoom** | Scale the whole page from 80% to 150% |
 | 🔤 **Font Family** | Switch the page font — system fonts, or Google Fonts loaded from the web (Roboto, Open Sans, Noto Sans SC…) |
 | 👁️ **Preset Themes** | Light, Warm Tone, Green, Ivory, Dark, Sepia, Night Blue, High Contrast — one click to apply |
