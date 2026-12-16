@@ -16,7 +16,7 @@ Une extension légère qui vous permet de personnaliser instantanément la coule
 
 | Fonctionnalité | Description |
 |---------|-------------|
-| 🎨 **Couleur de fond, du texte et des liens** | Choisissez n'importe quelle couleur via le sélecteur natif ou saisissez directement un code hexadécimal ; la couleur des liens s'ajuste automatiquement pour la lisibilité |
+| 🎨 **Couleur de fond, du texte et des liens** | Choisissez n'importe quelle couleur via le sélecteur natif ou saisissez directement un code hexadécimal ; la couleur des liens suit le fond automatiquement (Auto) ou se règle à la main |
 | 🔠 **Zoom de page** | Agrandit ou réduit toute la page de 80 % à 150 % |
 | 🔤 **Famille de police** | Changez la police de la page — polices système ou Google Fonts chargées depuis le web (Roboto, Open Sans, Noto Sans SC…) |
 | 👁️ **Thèmes prédéfinis** | Clair, Ton chaud, Vert, Ivoire, Sombre, Sépia, Nuit bleue, Contraste élevé — application en un clic |
@@ -39,17 +39,9 @@ Une extension légère qui vous permet de personnaliser instantanément la coule
 | ☁️ **Synchronisation cloud** | Synchronisez configurations de sites, liste noire, activation et thème par défaut entre profils Chrome/Edge/Firefox connectés au même compte de navigateur (sans backend, via `storage.sync`) |
 | 🎨 **Thème par défaut** | Appliquez un thème global à tous les sites sans configuration propre ; la réinitialisation y revient |
 | 📥 **Restauration complète** | Importez des sauvegardes de plus de 5 sites, thème par défaut inclus |
-| 🌙 **Bascule programmée** | Applique automatiquement le thème sombre intégré à tous les sites entre deux horaires choisis (ex. 19:00–07:00) |
+| 🌙 **Bascule programmée** | Applique automatiquement le thème choisi à tous les sites entre deux horaires choisis (ex. 19:00–07:00) |
 
 > Voir les [tarifs VKT](https://annmax1983.com/pricing.html) pour les options de licence.
-
----
-
-## Aperçu
-
-<p align="center">
-  <img src="../screenshots/en.png" alt="Aperçu StylePatch" width="640">
-</p>
 
 ---
 
@@ -101,7 +93,7 @@ Cliquez sur **⚙ Gestionnaire de configurations** en haut à droite du popup po
 - **Importez** un fichier de sauvegarde pour restaurer les réglages sur un autre appareil ou après une réinstallation (l'import gratuit est limité à 5 sites)
 - **Synchronisation cloud** (Pro) — répliquez la configuration entre profils Chrome/Edge/Firefox connectés au même compte de navigateur
 - **Thème par défaut** (Pro) — consultez ou supprimez le thème appliqué aux sites sans configuration propre
-- **Bascule programmée** (Pro) — définissez la plage du thème sombre et activez-la ou désactivez-la
+- **Bascule programmée** (Pro) — définissez le thème et la plage horaire et activez-la ou désactivez-la
 
 ---
 

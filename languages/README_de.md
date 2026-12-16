@@ -16,7 +16,7 @@ Eine schlanke Browser-Erweiterung, mit der du Hintergrundfarbe, Textfarbe, Linkf
 
 | Funktion | Beschreibung |
 |----------|--------------|
-| 🎨 **Hintergrund-, Text- & Linkfarbe** | Wähle eine beliebige Farbe über den nativen Farbwähler oder gib den Hex-Code direkt ein; Linkfarbe passt sich automatisch für bessere Lesbarkeit an |
+| 🎨 **Hintergrund-, Text- & Linkfarbe** | Wähle eine beliebige Farbe über den nativen Farbwähler oder gib den Hex-Code direkt ein; die Linkfarbe folgt per Auto automatisch dem Hintergrund oder wird von Hand gewählt |
 | 🔠 **Seitenzoom** | Die ganze Seite von 80% bis 150% skalieren |
 | 🔤 **Schriftart** | Seiten-Schriftart wechseln — Systemschriften oder Google Fonts aus dem Web (Roboto, Open Sans, Noto Sans SC…) |
 | 👁️ **Vorgefertigte Themes** | Hell, Warmton, Grün, Elfenbein, Dunkel, Sepia, Blaue Nacht, Hoher Kontrast — ein Klick zum Anwenden |
@@ -39,17 +39,9 @@ Eine schlanke Browser-Erweiterung, mit der du Hintergrundfarbe, Textfarbe, Linkf
 | ☁️ **Cloud-Sync** | Website-Konfigurationen, Blacklist, EIN/AUS-Status und Standard-Theme zwischen Chrome/Edge/Firefox-Profilen mit demselben Browserkonto synchron halten (kein Backend, nutzt `storage.sync`) |
 | 🎨 **Standard-Theme** | Ein globales Theme auf alle Seiten ohne eigene Konfiguration anwenden; der Reset fällt darauf zurück |
 | 📥 **Vollständige Wiederherstellung** | Backups mit mehr als 5 Seiten inklusive Standard-Theme importieren |
-| 🌙 **Zeitgesteuerter Wechsel** | Wendet das integrierte dunkle Theme zwischen zwei gewählten Zeiten (z. B. 19:00–07:00) automatisch auf alle Seiten an |
+| 🌙 **Zeitgesteuerter Wechsel** | Wendet ein gewähltes Theme zwischen zwei gewählten Zeiten (z. B. 19:00–07:00) automatisch auf alle Seiten an |
 
 > Siehe [VKT Preise](https://annmax1983.com/pricing.html) für Lizenzoptionen.
-
----
-
-## Vorschau
-
-<p align="center">
-  <img src="../screenshots/en.png" alt="StylePatch Vorschau" width="640">
-</p>
 
 ---
 
@@ -101,7 +93,7 @@ Klicke oben rechts im Popup auf **⚙ Konfigurationsmanager**, um die Konfigurat
 - Eine Backup-Datei **importieren**, um Einstellungen auf einem anderen Gerät oder nach Neuinstallation wiederherzustellen (kostenloser Import auf 5 Seiten begrenzt)
 - **Cloud-Sync** (Pro) — Konfigurationen zwischen Chrome/Edge/Firefox-Profilen mit demselben Browserkonto spiegeln
 - **Standard-Theme** (Pro) — das Theme für Seiten ohne eigene Konfiguration prüfen oder entfernen
-- **Zeitgesteuerter Wechsel** (Pro) — Zeitfenster für das dunkle Theme festlegen und ein-/ausschalten
+- **Zeitgesteuerter Wechsel** (Pro) — Theme und Zeitfenster festlegen und ein-/ausschalten
 
 ---
 

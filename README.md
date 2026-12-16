@@ -16,7 +16,7 @@ A lightweight browser extension that lets you customize any webpage's background
 
 | Feature | Description |
 |---------|-------------|
-| 🎨 **Background, Text & Link Color** | Pick any color via native color picker or type hex code directly; link color can also follow the background automatically |
+| 🎨 **Background, Text & Link Color** | Pick any color via native color picker or type hex code directly; link color follows the background automatically in Auto mode, or you can pick it by hand |
 | 🔠 **Page Zoom** | Scale the whole page from 80% to 150% |
 | 🔤 **Font Family** | Switch the page font — system fonts, or Google Fonts loaded from the web (Roboto, Open Sans, Noto Sans SC…) |
 | 👁️ **Preset Themes** | Light, Warm Tone, Green, Ivory, Dark, Sepia, Night Blue, High Contrast — one click to apply |
@@ -39,17 +39,9 @@ A lightweight browser extension that lets you customize any webpage's background
 | ☁️ **Cloud Sync** | Keep site configs, the blacklist, the on/off toggle and your default theme in sync across profiles signed in to the same browser account — Chrome, Edge or Firefox (no backend, uses the browser's own `storage.sync`) |
 | 🎨 **Default Theme** | Apply one global theme to every site without its own config; reset falls back to it |
 | 📥 **Full Restore** | Import backups larger than 5 sites, including your default theme |
-| 🌙 **Scheduled Switch** | Apply the built-in dark theme to every site between two times you choose (e.g. 19:00–07:00), automatically |
+| 🌙 **Scheduled Switch** | Apply a theme you choose to every site between two times you choose (e.g. 19:00–07:00), automatically |
 
 > See [VKT Pricing](https://annmax1983.com/pricing.html) for license options.
-
----
-
-## Preview
-
-<p align="center">
-  <img src="screenshots/en.png" alt="StylePatch Preview" width="640">
-</p>
 
 ---
 
@@ -101,7 +93,7 @@ Click **⚙ Config Manager** in the top-right corner of the popup header to open
 - **Import** a backup file to restore settings on another device or after reinstalling (free imports are capped at 5 sites)
 - **Cloud Sync** (Pro) — mirror configs across profiles signed in to the same browser account (Chrome / Edge / Firefox)
 - **Default Theme** (Pro) — review or remove the theme applied to sites without their own config
-- **Scheduled Switch** (Pro) — set the dark-mode window and turn it on or off
+- **Scheduled Switch** (Pro) — choose the theme and time window and turn it on or off
 
 ---
 
@@ -131,7 +123,7 @@ StylePatch follows privacy-by-design principles and collects zero user data:
 1. **Permissions requested** — only four:
    - `storage`: Saves your custom colors, page zoom, font family, site blacklist and theme preferences. Local data uses the extension's local storage (`storage.local`); the optional Pro Cloud Sync uses the browser's sync storage (`storage.sync`) — the same permission on every supported browser.
    - `scripting`: Used only to inject the generated CSS into the current tab (in the extension's isolated world). It does not read page content or execute remote code.
-   - `alarms`: Used only to wake the service worker at the scheduled dark-mode boundary. No data is involved and nothing polls in the background.
+   - `alarms`: Used only to wake the service worker at the scheduled theme boundary. No data is involved and nothing polls in the background.
    - `host_permissions`: Only used to inject custom CSS styles to adjust page appearance. Does not read DOM text, images, cookies, login credentials or form data.
 
 1. **No tracking** — No browsing history access, no embedded third-party trackers, no analytics.

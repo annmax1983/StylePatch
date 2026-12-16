@@ -16,7 +16,7 @@ Una extensión ligera para el navegador que te permite personalizar al instante 
 
 | Funcionalidad | Descripción |
 |---------|-------------|
-| 🎨 **Color de fondo, texto y enlaces** | Elige cualquier color con el selector nativo o escribe el código hex directamente; el color de los enlaces se ajusta automáticamente para legibilidad |
+| 🎨 **Color de fondo, texto y enlaces** | Elige cualquier color con el selector nativo o escribe el código hex directamente; el color de los enlaces sigue el fondo automáticamente (Auto) o se elige a mano |
 | 🔠 **Zoom de página** | Escala toda la página del 80% al 150% |
 | 🔤 **Familia tipográfica** | Cambia la fuente de la página — fuentes del sistema o Google Fonts cargados desde la web (Roboto, Open Sans, Noto Sans SC…) |
 | 👁️ **Temas predefinidos** | Claro, Tono cálido, Verde, Marfil, Oscuro, Sepia, Noche azul, Alto contraste — un clic para aplicar |
@@ -39,17 +39,9 @@ Una extensión ligera para el navegador que te permite personalizar al instante 
 | ☁️ **Sincronización en la nube** | Mantén sincronizados la configuración de sitios, la lista negra, el interruptor y el tema predeterminado entre perfiles de Chrome/Edge/Firefox con la misma cuenta de navegador (sin backend, usa `storage.sync`) |
 | 🎨 **Tema predeterminado** | Aplica un tema global a todos los sitios sin configuración propia; el restablecimiento vuelve a él |
 | 📥 **Restauración completa** | Importa respaldos de más de 5 sitios, incluido tu tema predeterminado |
-| 🌙 **Cambio programado** | Aplica el tema oscuro integrado a todos los sitios entre dos horas que elijas (p. ej. 19:00–07:00), de forma automática |
+| 🌙 **Cambio programado** | Aplica un tema elegido a todos los sitios entre dos horas que elijas (p. ej. 19:00–07:00), de forma automática |
 
 > Consulta [VKT Pricing](https://annmax1983.com/pricing.html) para opciones de licencia.
-
----
-
-## Vista previa
-
-<p align="center">
-  <img src="../screenshots/en.png" alt="Vista previa de StylePatch" width="640">
-</p>
 
 ---
 
@@ -101,7 +93,7 @@ Haz clic en **⚙ Gestor de configuraciones** en la esquina superior derecha del
 - **Importar** un archivo de respaldo para restaurar la configuración en otro dispositivo o después de reinstalar (la importación gratuita se limita a 5 sitios)
 - **Sincronización en la nube** (Pro) — replica la configuración entre perfiles de Chrome/Edge/Firefox con la misma cuenta de navegador
 - **Tema predeterminado** (Pro) — revisa o elimina el tema aplicado a los sitios sin configuración propia
-- **Cambio programado** (Pro) — define el horario del tema oscuro y actívalo o desactívalo
+- **Cambio programado** (Pro) — elige el tema y el horario y actívalo o desactívalo
 
 ---
 
